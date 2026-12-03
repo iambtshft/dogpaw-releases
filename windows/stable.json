@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "v0.3.0",
-  "publishedAt": "2026-12-03T14:57:07Z",
-  "notes": "Initial native Windows 11 x86-64 release of dogpaw (0.3.0): privileged Windows service with WFP Traffic Guard Kill Switch, full multi-protocol tunnel and direct-bypass helper, OLED Ocean tray flyout and Settings UI, and Ed25519-signed manual updates.",
+  "version": "v0.3.1",
+  "publishedAt": "2026-12-03T21:33:47Z",
+  "notes": "dogpaw 0.3.1 for Windows 11: faster tunnel teardown & disconnect cleanup, 3-server parallel bootstrap DoT, provider pool grouping with resilient pool DNS, fail-closed withdrawn-pin handling, ADR 0024 active-tunnel refresh reconciliation, native GUI installer & shortcut refresh, and unified frameless app, taskbar, tray, and About icons.",
   "artifacts": [
     {
       "target": "windows",
       "arch": "amd64",
       "format": "exe",
-      "filename": "dogpaw-0.3.0-windows-x64-setup.exe",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/win-v0.3.0/dogpaw-0.3.0-windows-x64-setup.exe",
-      "sha256": "9c7ae1af924d806f6528343dd738925d3648a9df463bc51182a790887cccb7cd",
-      "size": 34436096
+      "filename": "dogpaw-0.3.1-windows-x64-setup.exe",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/win-v0.3.1/dogpaw-0.3.1-windows-x64-setup.exe",
+      "sha256": "0cb5e71c61a08c0f66ec4ccf5ab8930091f826e9875f34f5e67ba0db59d41ceb",
+      "size": 34992640
     }
   ]
 }
