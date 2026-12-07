@@ -3,9 +3,12 @@
   "app": "android",
   "inFlight": {
     "mode": "publish",
-    "phase": "verifying",
+    "phase": "promoting",
     "tag": "android-v0.1.0",
     "token": "15ace52d21e449c39d8bfb5073280b64",
-    "acquiredAt": 1796686282.011
+    "acquiredAt": 1796686282.011,
+    "draftId": 473021783,
+    "version": "0.1.0",
+    "build": 1
   }
 }
