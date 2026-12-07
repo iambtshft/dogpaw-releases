@@ -1,7 +1,13 @@
 {
   "schemaVersion": 1,
   "app": "windows",
-  "inFlight": null,
+  "inFlight": {
+    "mode": "draft",
+    "phase": "draft",
+    "tag": "win-v0.4.0",
+    "token": "c8d3dc6030e9487cb34afde5dca91b2c",
+    "acquiredAt": 1796666997.991
+  },
   "publishedTag": "win-v0.3.1",
   "publishedVersion": "0.3.1"
 }
