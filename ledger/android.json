@@ -1,11 +1,5 @@
 {
   "schemaVersion": 1,
   "app": "android",
-  "inFlight": {
-    "mode": "draft",
-    "phase": "draft",
-    "tag": "android-v0.1.0",
-    "token": "658b639756be4c2e9df8020d3f315e21",
-    "acquiredAt": 1796670422.465
-  }
+  "inFlight": null
 }
