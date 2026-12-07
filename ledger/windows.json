@@ -3,10 +3,12 @@
   "app": "windows",
   "inFlight": {
     "mode": "publish",
-    "phase": "verifying",
+    "phase": "promoting",
     "tag": "win-v0.4.0",
     "token": "1b0ec02dd13e45938e6d7793fe7ef48f",
-    "acquiredAt": 1796686133.899
+    "acquiredAt": 1796686133.899,
+    "draftId": 473021631,
+    "version": "0.4.0"
   },
   "publishedTag": "win-v0.3.1",
   "publishedVersion": "0.3.1"
