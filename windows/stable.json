@@ -1,18 +1,18 @@
 {
   "schemaVersion": 1,
   "channel": "stable",
-  "version": "v0.3.1",
-  "publishedAt": "2026-12-03T21:33:47Z",
-  "notes": "dogpaw 0.3.1 for Windows 11: faster tunnel teardown & disconnect cleanup, 3-server parallel bootstrap DoT, provider pool grouping with resilient pool DNS, fail-closed withdrawn-pin handling, ADR 0024 active-tunnel refresh reconciliation, native GUI installer & shortcut refresh, and unified frameless app, taskbar, tray, and About icons.",
+  "version": "v0.4.0",
+  "publishedAt": "2026-12-07T23:25:13Z",
+  "notes": "Morph (xhttp-pq) post-quantum support, AirDrop-like LAN Transfer & Backup redesign, external sing-box/Xray/Mieru interop, stale-pin recovery UX, idle Living Paw motion, Dogpaw branding, and fail-closed reload hardening.",
   "artifacts": [
     {
       "target": "windows",
       "arch": "amd64",
       "format": "exe",
-      "filename": "dogpaw-0.3.1-windows-x64-setup.exe",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/win-v0.3.1/dogpaw-0.3.1-windows-x64-setup.exe",
-      "sha256": "0cb5e71c61a08c0f66ec4ccf5ab8930091f826e9875f34f5e67ba0db59d41ceb",
-      "size": 34992640
+      "filename": "dogpaw-0.4.0-windows-x64-setup.exe",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/win-v0.4.0/dogpaw-0.4.0-windows-x64-setup.exe",
+      "sha256": "5d791686db63277aaf618d1bff1b853231e7c48475838c454b39be89f8450529",
+      "size": 35516416
     }
   ]
 }
