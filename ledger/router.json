@@ -1,7 +1,13 @@
 {
   "schemaVersion": 1,
   "app": "router",
-  "inFlight": null,
+  "inFlight": {
+    "mode": "publish",
+    "phase": "verifying",
+    "tag": "router-v1.1.0",
+    "token": "6b98f83e7f8f47469838044a15376533",
+    "acquiredAt": 1796686226.675
+  },
   "publishedTag": "router-v1.0.0",
   "publishedVersion": "1.0.0"
 }
