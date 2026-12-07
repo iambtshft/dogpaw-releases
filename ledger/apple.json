@@ -1,7 +1,13 @@
 {
   "schemaVersion": 1,
   "app": "apple",
-  "inFlight": null,
+  "inFlight": {
+    "mode": "draft",
+    "phase": "draft",
+    "tag": "v0.4.0",
+    "token": "ad4415e817aa46b4be4179b8d88f885d",
+    "acquiredAt": 1796683397.03
+  },
   "publishedTag": "v0.3.1",
   "publishedVersion": "0.3.1",
   "publishedBuild": 31
