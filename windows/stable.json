@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "keyId": "windows-2026-a",
+  "feedRevision": 4,
+  "version": "v0.11.0",
+  "publishedAt": "2026-12-09T20:46:31Z",
+  "expiresAt": "2027-01-08T20:46:31Z",
+  "notes": "dogpaw v0.11.0 for Windows 11 x86-64.",
+  "artifacts": [
+    {
+      "target": "windows",
+      "arch": "amd64",
+      "format": "exe",
+      "filename": "dogpaw-0.11.0-windows-x64-setup.exe",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.11.0/dogpaw-0.11.0-windows-x64-setup.exe",
+      "sha256": "16818128649866988e0681c150cd656f5c07f217e28da9153ec382e717ca2912",
+      "size": 34774528
+    }
+  ]
+}

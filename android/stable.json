@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "channel": "stable",
+  "keyId": "android-2026-a",
+  "feedRevision": 2,
+  "applicationId": "dev.btshft.dogpaw.android",
+  "version": "0.11.0",
+  "versionCode": 2,
+  "publishedAt": "2026-12-09T20:56:52Z",
+  "expiresAt": "2027-01-08T20:56:52Z",
+  "notes": "dogpaw 0.11.0 for Android and Android TV.",
+  "artifacts": [
+    {
+      "target": "android",
+      "arch": "universal",
+      "format": "apk",
+      "minSdk": 29,
+      "supportedAbis": [
+        "arm64-v8a",
+        "armeabi-v7a"
+      ],
+      "filename": "dogpaw-0.11.0-universal.apk",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.11.0/dogpaw-0.11.0-universal.apk",
+      "size": 152612511,
+      "sha256": "f90c4a58ad81b0cfcdde0459f168beba830b95b11bbeee6f5bd464cce296ad38",
+      "signingCertSha256": "9b2cb2d79cea9e6f375624329d08ddbdddadcf326e8b8a2494b89f5c07dab691"
+    }
+  ]
+}
