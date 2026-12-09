@@ -1,5 +1,11 @@
 {
   "schemaVersion": 2,
   "platforms": {},
-  "inFlight": null
+  "inFlight": {
+    "mode": "publish",
+    "phase": "verifying",
+    "tag": "v0.11.0",
+    "token": "598d95a920854c92a1e262fce946108f",
+    "acquiredAt": 1796849903.48
+  }
 }
