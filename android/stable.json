@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "android-2026-a",
-  "feedRevision": 2,
+  "feedRevision": 3,
   "applicationId": "dev.btshft.dogpaw.android",
-  "version": "0.11.0",
-  "versionCode": 2,
-  "publishedAt": "2026-12-09T20:56:52Z",
-  "expiresAt": "2027-01-08T20:56:52Z",
-  "notes": "dogpaw 0.11.0 for Android and Android TV.",
+  "version": "0.12.0",
+  "versionCode": 3,
+  "publishedAt": "2026-12-10T11:15:19Z",
+  "expiresAt": "2027-01-09T11:15:19Z",
+  "notes": "Reverse country routing and custom per-domain overrides across macOS, iOS, Windows, and Android; iOS Settings back-hang fix and local stability diagnostics; OpenWrt router TUN MTU 1500 fix for nested UDP VPNs; retired Morph (xhttp-pq).",
   "artifacts": [
     {
       "target": "android",
@@ -19,10 +19,10 @@
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "filename": "dogpaw-0.11.0-universal.apk",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.11.0/dogpaw-0.11.0-universal.apk",
-      "size": 152612511,
-      "sha256": "f90c4a58ad81b0cfcdde0459f168beba830b95b11bbeee6f5bd464cce296ad38",
+      "filename": "dogpaw-0.12.0-universal.apk",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.12.0/dogpaw-0.12.0-universal.apk",
+      "size": 152563359,
+      "sha256": "923f2006e9dae6bfee5296a43db980a9fed95227096c70c18b6513d6bf4a3137",
       "signingCertSha256": "9b2cb2d79cea9e6f375624329d08ddbdddadcf326e8b8a2494b89f5c07dab691"
     }
   ]
