@@ -7,15 +7,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>dogpaw macOS updates</description>
     <language>en</language>
     <item>
-      <title>dogpaw 0.12.0</title>
-      <pubDate>Thu, 10 Dec 2026 11:12:26 GMT</pubDate>
-      <sparkle:version>34</sparkle:version>
-      <sparkle:shortVersionString>0.12.0</sparkle:shortVersionString>
+      <title>dogpaw 0.13.0</title>
+      <pubDate>Fri, 11 Dec 2026 18:50:28 GMT</pubDate>
+      <sparkle:version>35</sparkle:version>
+      <sparkle:shortVersionString>0.13.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/iambtshft/dogpaw-releases/releases/download/v0.12.0/dogpaw-0.12.0-macos.dmg" length="32800509" type="application/octet-stream" sparkle:edSignature="6awPnazoe71mbr5lo+pjXJ0vlQezY8K8GUaiv1QiYZ+0h17QKAJ/LWkQez2tO8niLucVykHOJduyqYQ8lzO2BQ=="></enclosure>
+      <enclosure url="https://github.com/iambtshft/dogpaw-releases/releases/download/v0.13.0/dogpaw-0.13.0-macos.dmg" length="34849590" type="application/octet-stream" sparkle:edSignature="u0Yuha6ogQtDjrzTvRc7TkxyArjU6M+duGM0ddaL+IiG1SrPEwt1o/NYc0YyDcIQ28vCEBug8HgqnseM1Nh7CQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: WXWZrn17dz8Y1abuyJFuHsIrfmVa2P8cygmCwHg7VghU7qrj7lOpw09gxXk2h5RKS8ElMvlemDyXUSFOp2C9Dw==
+edSignature: EVXRmSsq/A3ZrgVTD1kIq6E6sxmuponboSL3CyGOkFFc5KXoTKyeHQ5SmoltkEfcwKJZ/BJElAvf+0j99LozDg==
 length: 1240
 -->

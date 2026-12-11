@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "windows-2026-a",
-  "feedRevision": 5,
-  "version": "v0.12.0",
-  "publishedAt": "2026-12-10T11:12:52Z",
-  "expiresAt": "2027-01-09T11:12:52Z",
-  "notes": "Reverse country routing and custom per-domain overrides across macOS, iOS, Windows, and Android; iOS Settings back-hang fix and local stability diagnostics; OpenWrt router TUN MTU 1500 fix for nested UDP VPNs; retired Morph (xhttp-pq).",
+  "feedRevision": 6,
+  "version": "v0.13.0",
+  "publishedAt": "2026-12-11T18:51:11Z",
+  "expiresAt": "2027-01-10T18:51:11Z",
+  "notes": "dogpaw v0.13.0 for Windows 11 x86-64.",
   "artifacts": [
     {
       "target": "windows",
       "arch": "amd64",
       "format": "exe",
-      "filename": "dogpaw-0.12.0-windows-x64-setup.exe",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.12.0/dogpaw-0.12.0-windows-x64-setup.exe",
-      "sha256": "b2b0679f8d10d8cf7e25bfb8e980544a842ebd2508bb39267bdcb0f87cdd656f",
-      "size": 34768384
+      "filename": "dogpaw-0.13.0-windows-x64-setup.exe",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.13.0/dogpaw-0.13.0-windows-x64-setup.exe",
+      "sha256": "468938f2d4c8db3751b8ca071175e33e17f6f5e7aafffb7933fb5a88e3896315",
+      "size": 34920960
     }
   ]
 }
