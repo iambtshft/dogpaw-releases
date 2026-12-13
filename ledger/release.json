@@ -23,13 +23,7 @@
       "publishedFeedRevision": 4
     }
   },
-  "inFlight": {
-    "mode": "draft",
-    "phase": "draft",
-    "tag": "v0.14.0",
-    "token": "3cb2453000084ff2910023d813bc9ec9",
-    "acquiredAt": 1797180715.019
-  },
+  "inFlight": null,
   "publishedTag": "v0.13.0",
   "publishedVersion": "0.13.0"
 }
