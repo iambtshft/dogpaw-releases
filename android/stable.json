@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "android-2026-a",
-  "feedRevision": 4,
+  "feedRevision": 5,
   "applicationId": "dev.btshft.dogpaw.android",
-  "version": "0.13.0",
-  "versionCode": 4,
-  "publishedAt": "2026-12-11T18:54:02Z",
-  "expiresAt": "2027-01-10T18:54:02Z",
-  "notes": "dogpaw 0.13.0 for Android and Android TV.",
+  "version": "0.14.0",
+  "versionCode": 5,
+  "publishedAt": "2026-12-13T16:51:16Z",
+  "expiresAt": "2027-01-12T16:51:16Z",
+  "notes": "dogpaw 0.14.0 for Android and Android TV.",
   "artifacts": [
     {
       "target": "android",
@@ -19,10 +19,10 @@
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "filename": "dogpaw-0.13.0-universal.apk",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.13.0/dogpaw-0.13.0-universal.apk",
-      "size": 153267871,
-      "sha256": "27d41b44572251eefa2ac0dab13077958bc833a702c68a8295c5d17066c9aa56",
+      "filename": "dogpaw-0.14.0-universal.apk",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.14.0/dogpaw-0.14.0-universal.apk",
+      "size": 153628319,
+      "sha256": "e6af0783971f66dc30946514be17c7bc811ea7f0d177d8f6db00b554dcb8d984",
       "signingCertSha256": "9b2cb2d79cea9e6f375624329d08ddbdddadcf326e8b8a2494b89f5c07dab691"
     }
   ]
