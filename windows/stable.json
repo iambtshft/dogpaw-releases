@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "windows-2026-a",
-  "feedRevision": 7,
-  "version": "v0.14.0",
-  "publishedAt": "2026-12-13T16:45:53Z",
-  "expiresAt": "2027-01-12T16:45:53Z",
-  "notes": "dogpaw v0.14.0 for Windows 11 x86-64.",
+  "feedRevision": 8,
+  "version": "v0.15.0",
+  "publishedAt": "2026-12-17T12:27:46Z",
+  "expiresAt": "2027-01-16T12:27:46Z",
+  "notes": "Adds Sudoku, automatic subscription refresh, and DNS checks that follow the active VPN session.",
   "artifacts": [
     {
       "target": "windows",
       "arch": "amd64",
       "format": "exe",
-      "filename": "dogpaw-0.14.0-windows-x64-setup.exe",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.14.0/dogpaw-0.14.0-windows-x64-setup.exe",
-      "sha256": "f347ce7e8311960dc564e2f9c52baabc50b4897786b44bbab3fb68f96861f744",
-      "size": 34966016
+      "filename": "dogpaw-0.15.0-windows-x64-setup.exe",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.15.0/dogpaw-0.15.0-windows-x64-setup.exe",
+      "sha256": "f876deff49f88729c3d1bad98c2d09cc68aaea0c4d4e93e62971b23d82efbd0e",
+      "size": 35262464
     }
   ]
 }
