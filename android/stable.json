@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "android-2026-a",
-  "feedRevision": 7,
+  "feedRevision": 8,
   "applicationId": "dev.btshft.dogpaw.android",
-  "version": "0.16.0",
-  "versionCode": 7,
-  "publishedAt": "2026-12-18T18:08:13Z",
-  "expiresAt": "2027-01-17T18:08:13Z",
-  "notes": "## dogpaw v0.16.0\n\n### Transport & Performance\n- **Sudoku:** pooled DNS UoT queries with TUN port-53 pooling and one-way promotion, 2 lazy compact mobile carriers, mux stream reset & backpressure fixes, coalesced `sendDirect` writes, and router warm carriers (#228, #231, #234, #236, #238).\n- **AmneziaWG 3.1:** eliminated ~1s cold-connect stall via synchronous WireGuard `device.Up()` startup gating (#233).\n- **Mieru:** bounded TCP stream queues (#236) and `MULTIPLEXING_HIGH` on Mieru UDP profiles (#232).\n- **VLESS:** hardened Reality/TLS defaults and profile-aware XHTTP tuning (#233).\n\n### Reliability & Fixes\n- **OpenWrt Router:** hedged 2-zone uncached DNS canary (`cloudflare-dns.com` + `dns.google`) and two-strike steady-state withdrawal to prevent false `VPN verification failed` flips on UDP/AWG 3.1 uplinks (#239).\n- **Apple / Sync / Settings:** preserved and union-seeded local server library on fresh gen-1 iCloud Sync (#227) and aligned live group member status with strict per-group pinning (#229).\n- **VPS / Tooling:** RAM-tiered VPS TCP sysctl & AWG FQ qdisc (#230) and `DogpawLab` real-device iOS E2E harness (#237).",
+  "version": "0.16.1",
+  "versionCode": 8,
+  "publishedAt": "2026-12-22T00:31:49Z",
+  "expiresAt": "2027-01-21T00:31:49Z",
+  "notes": "Share XUDP associations per routing scope, bound UDP queue staleness, recover stalled iOS wake traffic, and update Go/Sparkle/UI dependencies.",
   "artifacts": [
     {
       "target": "android",
@@ -19,10 +19,10 @@
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "filename": "dogpaw-0.16.0-universal.apk",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.0/dogpaw-0.16.0-universal.apk",
-      "size": 130092988,
-      "sha256": "93b389c570f5eb0bad8e7b7b6c19ea9e95e3c1164e5e8235dbccd973d114fe77",
+      "filename": "dogpaw-0.16.1-universal.apk",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.1/dogpaw-0.16.1-universal.apk",
+      "size": 130469820,
+      "sha256": "c64fad6965d4edfc8536b13825a1c3e77d1ed132ff3cda1c131028d6d117232b",
       "signingCertSha256": "9b2cb2d79cea9e6f375624329d08ddbdddadcf326e8b8a2494b89f5c07dab691"
     }
   ]

@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "windows-2026-a",
-  "feedRevision": 9,
-  "version": "v0.16.0",
-  "publishedAt": "2026-12-18T18:00:37Z",
-  "expiresAt": "2027-01-17T18:00:37Z",
-  "notes": "## dogpaw v0.16.0\n\n### Transport & Performance\n- **Sudoku:** pooled DNS UoT queries with TUN port-53 pooling and one-way promotion, 2 lazy compact mobile carriers, mux stream reset & backpressure fixes, coalesced `sendDirect` writes, and router warm carriers (#228, #231, #234, #236, #238).\n- **AmneziaWG 3.1:** eliminated ~1s cold-connect stall via synchronous WireGuard `device.Up()` startup gating (#233).\n- **Mieru:** bounded TCP stream queues (#236) and `MULTIPLEXING_HIGH` on Mieru UDP profiles (#232).\n- **VLESS:** hardened Reality/TLS defaults and profile-aware XHTTP tuning (#233).\n\n### Reliability & Fixes\n- **OpenWrt Router:** hedged 2-zone uncached DNS canary (`cloudflare-dns.com` + `dns.google`) and two-strike steady-state withdrawal to prevent false `VPN verification failed` flips on UDP/AWG 3.1 uplinks (#239).\n- **Apple / Sync / Settings:** preserved and union-seeded local server library on fresh gen-1 iCloud Sync (#227) and aligned live group member status with strict per-group pinning (#229).\n- **VPS / Tooling:** RAM-tiered VPS TCP sysctl & AWG FQ qdisc (#230) and `DogpawLab` real-device iOS E2E harness (#237).",
+  "feedRevision": 10,
+  "version": "v0.16.1",
+  "publishedAt": "2026-12-22T00:25:32Z",
+  "expiresAt": "2027-01-21T00:25:32Z",
+  "notes": "Share XUDP associations per routing scope, bound UDP queue staleness, recover stalled iOS wake traffic, and update Go/Sparkle/UI dependencies.",
   "artifacts": [
     {
       "target": "windows",
       "arch": "amd64",
       "format": "exe",
-      "filename": "dogpaw-0.16.0-windows-x64-setup.exe",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.0/dogpaw-0.16.0-windows-x64-setup.exe",
-      "sha256": "540de59970394bd1e734fcf7fcdaa745063155778fbca22f649cd7a431f0ac53",
-      "size": 35328000
+      "filename": "dogpaw-0.16.1-windows-x64-setup.exe",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.1/dogpaw-0.16.1-windows-x64-setup.exe",
+      "sha256": "c42c2091fe22e6a1ee25d38aa4dbd641e4dbb39a5c7c82078dc08055368daaf9",
+      "size": 35462144
     }
   ]
 }
