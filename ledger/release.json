@@ -2,51 +2,28 @@
   "schemaVersion": 2,
   "platforms": {
     "apple": {
-      "publishedTag": "v0.16.0",
-      "publishedVersion": "0.16.0",
-      "publishedBuild": 38
+      "publishedTag": "v0.16.1",
+      "publishedVersion": "0.16.1",
+      "publishedBuild": 39
     },
     "windows": {
-      "publishedTag": "v0.16.0",
-      "publishedVersion": "0.16.0",
-      "publishedFeedRevision": 9
+      "publishedTag": "v0.16.1",
+      "publishedVersion": "0.16.1",
+      "publishedFeedRevision": 10
     },
     "router": {
-      "publishedTag": "v0.16.0",
-      "publishedVersion": "0.16.0",
-      "publishedFeedRevision": 8
+      "publishedTag": "v0.16.1",
+      "publishedVersion": "0.16.1",
+      "publishedFeedRevision": 9
     },
     "android": {
-      "publishedTag": "v0.16.0",
-      "publishedVersion": "0.16.0",
-      "publishedBuild": 7,
-      "publishedFeedRevision": 7
+      "publishedTag": "v0.16.1",
+      "publishedVersion": "0.16.1",
+      "publishedBuild": 8,
+      "publishedFeedRevision": 8
     }
   },
-  "inFlight": {
-    "mode": "publish",
-    "phase": "promoting",
-    "tag": "v0.16.1",
-    "token": "728be4bd52624cb0aea3e873b0741358",
-    "acquiredAt": 1797900310.279,
-    "draftId": 492060364,
-    "version": "0.16.1",
-    "platforms": {
-      "apple": {
-        "build": 39
-      },
-      "windows": {
-        "feedRevision": 10
-      },
-      "router": {
-        "feedRevision": 9
-      },
-      "android": {
-        "feedRevision": 8,
-        "build": 8
-      }
-    }
-  },
-  "publishedTag": "v0.16.0",
-  "publishedVersion": "0.16.0"
+  "inFlight": null,
+  "publishedTag": "v0.16.1",
+  "publishedVersion": "0.16.1"
 }
