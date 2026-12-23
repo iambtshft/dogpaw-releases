@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "android-2026-a",
-  "feedRevision": 8,
+  "feedRevision": 9,
   "applicationId": "dev.btshft.dogpaw.android",
-  "version": "0.16.1",
-  "versionCode": 8,
-  "publishedAt": "2026-12-22T00:31:49Z",
-  "expiresAt": "2027-01-21T00:31:49Z",
-  "notes": "Share XUDP associations per routing scope, bound UDP queue staleness, recover stalled iOS wake traffic, and update Go/Sparkle/UI dependencies.",
+  "version": "0.16.2",
+  "versionCode": 9,
+  "publishedAt": "2026-12-23T20:55:29Z",
+  "expiresAt": "2027-01-22T20:55:29Z",
+  "notes": "dogpaw 0.16.2 for Android and Android TV.",
   "artifacts": [
     {
       "target": "android",
@@ -19,10 +19,10 @@
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "filename": "dogpaw-0.16.1-universal.apk",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.1/dogpaw-0.16.1-universal.apk",
-      "size": 130469820,
-      "sha256": "c64fad6965d4edfc8536b13825a1c3e77d1ed132ff3cda1c131028d6d117232b",
+      "filename": "dogpaw-0.16.2-universal.apk",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.2/dogpaw-0.16.2-universal.apk",
+      "size": 130518972,
+      "sha256": "dcc742eb025b11a94fb4532ecdcddcc87ed0abbf493f5da7c854e64c573e8f8f",
       "signingCertSha256": "9b2cb2d79cea9e6f375624329d08ddbdddadcf326e8b8a2494b89f5c07dab691"
     }
   ]
