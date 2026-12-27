@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "windows-2026-a",
-  "feedRevision": 12,
-  "version": "v0.16.3",
-  "publishedAt": "2026-12-26T20:04:57Z",
-  "expiresAt": "2027-01-25T20:04:57Z",
-  "notes": "dogpaw v0.16.3 for Windows 11 x86-64.",
+  "feedRevision": 13,
+  "version": "v0.16.4",
+  "publishedAt": "2026-12-27T16:47:06Z",
+  "expiresAt": "2027-01-26T16:47:06Z",
+  "notes": "Cross-platform reliability hardening: safer failover & bootstrap DNS partial-resolution, faster Apple/Android/Windows subscription sync and Kill Switch resilience, and Windows IPC/latency probing fixes.",
   "artifacts": [
     {
       "target": "windows",
       "arch": "amd64",
       "format": "exe",
-      "filename": "dogpaw-0.16.3-windows-x64-setup.exe",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.3/dogpaw-0.16.3-windows-x64-setup.exe",
-      "sha256": "8b862872399e8899bd6356c1d0270d51c0f4bf76a87574032266f99be61e1e1e",
-      "size": 35517440
+      "filename": "dogpaw-0.16.4-windows-x64-setup.exe",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.4/dogpaw-0.16.4-windows-x64-setup.exe",
+      "sha256": "9659abba209bb624c2a2ff59ffaa292698e156f1bf1514b92ae41f13aaf31303",
+      "size": 36053504
     }
   ]
 }
