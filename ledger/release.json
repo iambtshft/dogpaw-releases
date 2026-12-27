@@ -2,9 +2,9 @@
   "schemaVersion": 2,
   "platforms": {
     "apple": {
-      "publishedTag": "v0.16.5",
-      "publishedVersion": "0.16.5",
-      "publishedBuild": 43
+      "publishedTag": "v0.16.6",
+      "publishedVersion": "0.16.6",
+      "publishedBuild": 44
     },
     "windows": {
       "publishedTag": "v0.16.4",
@@ -23,20 +23,7 @@
       "publishedFeedRevision": 11
     }
   },
-  "inFlight": {
-    "mode": "publish",
-    "phase": "promoting",
-    "tag": "v0.16.6",
-    "token": "0b12dcfc948f4f409bec314bfb0a00c4",
-    "acquiredAt": 1798408772.014,
-    "draftId": 500051111,
-    "version": "0.16.6",
-    "platforms": {
-      "apple": {
-        "build": 44
-      }
-    }
-  },
-  "publishedTag": "v0.16.5",
-  "publishedVersion": "0.16.5"
+  "inFlight": null,
+  "publishedTag": "v0.16.6",
+  "publishedVersion": "0.16.6"
 }
