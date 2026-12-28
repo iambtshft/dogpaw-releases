@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "android-2026-a",
-  "feedRevision": 15,
+  "feedRevision": 16,
   "applicationId": "dev.btshft.dogpaw.android",
-  "version": "0.17.0",
-  "versionCode": 15,
-  "publishedAt": "2026-12-28T16:41:50Z",
-  "expiresAt": "2027-01-27T16:41:50Z",
-  "notes": "External subscription usage indicator (iOS/macOS/Android), Router Web UI overhaul and Safari lag fix, Windows per-app routing hardening.",
+  "version": "0.17.1",
+  "versionCode": 16,
+  "publishedAt": "2026-12-28T21:53:03Z",
+  "expiresAt": "2027-01-27T21:53:03Z",
+  "notes": "## dogpaw v0.17.1\n\n### Highlights\n- **Blocking screens redesign (macOS, iOS, Android Phone & TV, Windows 11, OpenWrt Router):** Replaced legacy recovery cards with a unified open-canvas Living Paw layout, clearer VPN/Kill Switch stop gates before clearing saved data, 10-foot TV D-pad focus support, a compact Windows Settings recovery banner, and calm update/offline recovery screens on OpenWrt Router.\n\n### Fixes & Performance\n- **Windows 11:** Reduced tray flyout WebGL and IPC overhead and kept idle WebViews hidden on startup.\n- **macOS & iOS:** Fixed Liquid Glass popover text z-order overlap on macOS and clarified persisted external subscription refresh error messages.",
   "artifacts": [
     {
       "target": "android",
@@ -19,10 +19,10 @@
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "filename": "dogpaw-0.17.0-universal.apk",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.17.0/dogpaw-0.17.0-universal.apk",
+      "filename": "dogpaw-0.17.1-universal.apk",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.17.1/dogpaw-0.17.1-universal.apk",
       "size": 143960422,
-      "sha256": "bd3bf3bc9698dcb0ced0a7c6cf4b57b0deb407dd7649601dd6d25fec1c0476f8",
+      "sha256": "f69b49f598dbac1d64c971787bd1ad4bf0c01611960e5f6fbe16d743f68f632e",
       "signingCertSha256": "9b2cb2d79cea9e6f375624329d08ddbdddadcf326e8b8a2494b89f5c07dab691"
     }
   ]

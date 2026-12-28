@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "windows-2026-a",
-  "feedRevision": 17,
-  "version": "v0.17.0",
-  "publishedAt": "2026-12-28T16:30:01Z",
-  "expiresAt": "2027-01-27T16:30:01Z",
-  "notes": "External subscription usage indicator (iOS/macOS/Android), Router Web UI overhaul and Safari lag fix, Windows per-app routing hardening.",
+  "feedRevision": 18,
+  "version": "v0.17.1",
+  "publishedAt": "2026-12-28T21:39:20Z",
+  "expiresAt": "2027-01-27T21:39:20Z",
+  "notes": "## dogpaw v0.17.1\n\n### Highlights\n- **Blocking screens redesign (macOS, iOS, Android Phone & TV, Windows 11, OpenWrt Router):** Replaced legacy recovery cards with a unified open-canvas Living Paw layout, clearer VPN/Kill Switch stop gates before clearing saved data, 10-foot TV D-pad focus support, a compact Windows Settings recovery banner, and calm update/offline recovery screens on OpenWrt Router.\n\n### Fixes & Performance\n- **Windows 11:** Reduced tray flyout WebGL and IPC overhead and kept idle WebViews hidden on startup.\n- **macOS & iOS:** Fixed Liquid Glass popover text z-order overlap on macOS and clarified persisted external subscription refresh error messages.",
   "artifacts": [
     {
       "target": "windows",
       "arch": "amd64",
       "format": "exe",
-      "filename": "dogpaw-0.17.0-windows-x64-setup.exe",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.17.0/dogpaw-0.17.0-windows-x64-setup.exe",
-      "sha256": "3bbc958015d5423e5aa2408e351937f1e0a66690ea4d86f2dad32302cfb2f84e",
-      "size": 38518784
+      "filename": "dogpaw-0.17.1-windows-x64-setup.exe",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.17.1/dogpaw-0.17.1-windows-x64-setup.exe",
+      "sha256": "67a1da7185db1e42a604d84dcb4d46d450840a865e9f8f56289fd714e090b3ab",
+      "size": 38520832
     }
   ]
 }
