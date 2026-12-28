@@ -7,15 +7,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>dogpaw macOS updates</description>
     <language>en</language>
     <item>
-      <title>dogpaw 0.16.7</title>
-      <pubDate>Mon, 28 Dec 2026 12:11:33 GMT</pubDate>
-      <sparkle:version>45</sparkle:version>
-      <sparkle:shortVersionString>0.16.7</sparkle:shortVersionString>
+      <title>dogpaw 0.17.0</title>
+      <pubDate>Mon, 28 Dec 2026 16:29:45 GMT</pubDate>
+      <sparkle:version>46</sparkle:version>
+      <sparkle:shortVersionString>0.17.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.7/dogpaw-0.16.7-macos.dmg" length="38721513" type="application/octet-stream" sparkle:edSignature="DQzRy3itwx+yqC2U6Tka07N0fvjU39vuV4dSmsxP/xf7IYBif89c19TRk0U8aOGeJgYqSYXdi3Hz69waex5oCA=="></enclosure>
+      <enclosure url="https://github.com/iambtshft/dogpaw-releases/releases/download/v0.17.0/dogpaw-0.17.0-macos.dmg" length="38945022" type="application/octet-stream" sparkle:edSignature="5wCdzWZlOM+d33n3qavIbmEM9jAnz3FR0e4XXcB3ma7ERwspNMfyaTUiLcmCpg2KiOC63JBl53uFkB3NhY1yCg=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Rx7pIXsTqF8W2J2P9svRR7SJVd0VakKE0n2EdTP/xpMB0p7lPxJ0UdKKOXmBerkQUZPHCjvLpI7bPJlTW5bsDw==
+edSignature: symSK2C3sYzdL9OohZgsBn0VIThTXjOuMckeH3PJQxpISUWCBmOXQHh6tNJ0LXWzJ8ZxdEGQnCMrvB2cbfZlAA==
 length: 1240
 -->
