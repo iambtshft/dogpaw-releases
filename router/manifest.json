@@ -1,46 +1,46 @@
 {
   "schemaVersion": 1,
   "keyId": "router-2026-a",
-  "feedRevision": 12,
-  "version": "v0.16.4",
-  "publishedAt": "2026-12-27T16:47:19Z",
-  "expiresAt": "2027-01-26T16:47:19Z",
+  "feedRevision": 15,
+  "version": "v0.16.7",
+  "publishedAt": "2026-12-28T11:56:18Z",
+  "expiresAt": "2027-01-27T11:56:18Z",
   "artifacts": [
     {
       "target": "openwrt",
       "arch": "arm64",
       "format": "tar.gz",
-      "filename": "dogpaw-router-v0.16.4-openwrt-arm64.tar.gz",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.4/dogpaw-router-v0.16.4-openwrt-arm64.tar.gz",
-      "sha256": "1abcf4d2bdd1f81bc531ead3e55f8339a6bf463581eeb4aa9e3f013fc7240549",
-      "size": 25615566
+      "filename": "dogpaw-router-v0.16.7-openwrt-arm64.tar.gz",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.7/dogpaw-router-v0.16.7-openwrt-arm64.tar.gz",
+      "sha256": "a3d7a93930b519202f8e23528b6b698ecdbdfabd6460e3f1d9ff12f0d87bd24d",
+      "size": 27922230
     },
     {
       "target": "openwrt",
       "arch": "arm64",
       "format": "ipk",
-      "filename": "dogpaw-router_0.16.4_aarch64_cortex-a53.ipk",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.4/dogpaw-router_0.16.4_aarch64_cortex-a53.ipk",
-      "sha256": "248b7e57df82dd328c9c9358b6880ca6632e752af3e0634fc2de1f3d2a574182",
-      "size": 25571310
+      "filename": "dogpaw-router_0.16.7_aarch64_cortex-a53.ipk",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.7/dogpaw-router_0.16.7_aarch64_cortex-a53.ipk",
+      "sha256": "ced7ffef24d14b55a087b0a9ad7ce65a26a5c79429cfa776fd71b26b1a081bb4",
+      "size": 27873455
     },
     {
       "target": "openwrt",
       "arch": "amd64",
       "format": "tar.gz",
-      "filename": "dogpaw-router-v0.16.4-openwrt-amd64.tar.gz",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.4/dogpaw-router-v0.16.4-openwrt-amd64.tar.gz",
-      "sha256": "5ef831743820f4d68d268c7e2085bf910028a828f057b17c56f4d994b880dbd1",
-      "size": 28487837
+      "filename": "dogpaw-router-v0.16.7-openwrt-amd64.tar.gz",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.7/dogpaw-router-v0.16.7-openwrt-amd64.tar.gz",
+      "sha256": "e85b2f0ab1360ab3dba7a73ad93a9779cf72649817a6639f48cbcfbf899af199",
+      "size": 31025046
     },
     {
       "target": "openwrt",
       "arch": "amd64",
       "format": "ipk",
-      "filename": "dogpaw-router_0.16.4_x86_64.ipk",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.4/dogpaw-router_0.16.4_x86_64.ipk",
-      "sha256": "91a42175bf05d26bfe2cb2176cdc296d55e6db6f1fe757c46a2e42530fd6dd9d",
-      "size": 28438384
+      "filename": "dogpaw-router_0.16.7_x86_64.ipk",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.7/dogpaw-router_0.16.7_x86_64.ipk",
+      "sha256": "4c14d500575283a4a90d6f26c9ff4baa2c26dd0c07620df6dfdc01eed72fc019",
+      "size": 30972715
     }
   ]
 }

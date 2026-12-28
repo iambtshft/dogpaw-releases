@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "android-2026-a",
-  "feedRevision": 11,
+  "feedRevision": 14,
   "applicationId": "dev.btshft.dogpaw.android",
-  "version": "0.16.4",
-  "versionCode": 11,
-  "publishedAt": "2026-12-27T16:51:31Z",
-  "expiresAt": "2027-01-26T16:51:31Z",
-  "notes": "Cross-platform reliability hardening: safer failover & bootstrap DNS partial-resolution, faster Apple/Android/Windows subscription sync and Kill Switch resilience, and Windows IPC/latency probing fixes.",
+  "version": "0.16.7",
+  "versionCode": 14,
+  "publishedAt": "2026-12-28T12:34:25Z",
+  "expiresAt": "2027-01-27T12:34:25Z",
+  "notes": "Go 1.27.5 security updates, mihomo v1.19.36, Sparkle 2.11.1, Android Gradle/Compose/OkHttp updates, and stability fixes.",
   "artifacts": [
     {
       "target": "android",
@@ -19,10 +19,10 @@
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "filename": "dogpaw-0.16.4-universal.apk",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.4/dogpaw-0.16.4-universal.apk",
-      "size": 130715580,
-      "sha256": "8ab9dc06889cf66ca383c7ffb3d5e23b7fc66139e4b852156fa5df09a275ed9f",
+      "filename": "dogpaw-0.16.7-universal.apk",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.7/dogpaw-0.16.7-universal.apk",
+      "size": 143927658,
+      "sha256": "70bd612c83aa9394f2b68a224aa5945eafe9bb8655925133b93da48c1fc0f4c3",
       "signingCertSha256": "9b2cb2d79cea9e6f375624329d08ddbdddadcf326e8b8a2494b89f5c07dab691"
     }
   ]

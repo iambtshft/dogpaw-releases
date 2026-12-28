@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "windows-2026-a",
-  "feedRevision": 13,
-  "version": "v0.16.4",
-  "publishedAt": "2026-12-27T16:47:06Z",
-  "expiresAt": "2027-01-26T16:47:06Z",
-  "notes": "Cross-platform reliability hardening: safer failover & bootstrap DNS partial-resolution, faster Apple/Android/Windows subscription sync and Kill Switch resilience, and Windows IPC/latency probing fixes.",
+  "feedRevision": 16,
+  "version": "v0.16.7",
+  "publishedAt": "2026-12-28T11:40:24Z",
+  "expiresAt": "2027-01-27T11:40:24Z",
+  "notes": "Go 1.27.5 security updates, mihomo v1.19.36, Sparkle 2.11.1, Android Gradle/Compose/OkHttp updates, and stability fixes.",
   "artifacts": [
     {
       "target": "windows",
       "arch": "amd64",
       "format": "exe",
-      "filename": "dogpaw-0.16.4-windows-x64-setup.exe",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.4/dogpaw-0.16.4-windows-x64-setup.exe",
-      "sha256": "9659abba209bb624c2a2ff59ffaa292698e156f1bf1514b92ae41f13aaf31303",
-      "size": 36053504
+      "filename": "dogpaw-0.16.7-windows-x64-setup.exe",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.16.7/dogpaw-0.16.7-windows-x64-setup.exe",
+      "sha256": "0392809bb71b880a5a4beb058b337f032180caa8b5f71f25e89683c33852102d",
+      "size": 38489088
     }
   ]
 }
