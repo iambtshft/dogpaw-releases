@@ -25,10 +25,27 @@
   },
   "inFlight": {
     "mode": "publish",
-    "phase": "verifying",
+    "phase": "promoting",
     "tag": "v0.18.0",
     "token": "43de329a0ca5485983d249b5c9cf8e02",
-    "acquiredAt": 1798589658.587
+    "acquiredAt": 1798589658.587,
+    "draftId": 503210900,
+    "version": "0.18.0",
+    "platforms": {
+      "apple": {
+        "build": 48
+      },
+      "windows": {
+        "feedRevision": 19
+      },
+      "router": {
+        "feedRevision": 18
+      },
+      "android": {
+        "feedRevision": 17,
+        "build": 17
+      }
+    }
   },
   "publishedTag": "v0.17.1",
   "publishedVersion": "0.17.1"
