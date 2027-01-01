@@ -2,20 +2,20 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "windows-2026-a",
-  "feedRevision": 19,
-  "version": "v0.18.0",
-  "publishedAt": "2026-12-29T23:58:20Z",
-  "expiresAt": "2027-01-28T23:58:20Z",
-  "notes": "dogpaw v0.18.0 for Windows 11 x86-64.",
+  "feedRevision": 20,
+  "version": "v0.18.1",
+  "publishedAt": "2027-01-01T18:55:03Z",
+  "expiresAt": "2027-01-31T18:55:03Z",
+  "notes": "Desktop/TV keepalives, AmneziaWG 3.1 rekey/lifecycle stability, TCP-53 probes on external stream proxies, wake DNS/XUDP flush, and IPv6 fail-fast.",
   "artifacts": [
     {
       "target": "windows",
       "arch": "amd64",
       "format": "exe",
-      "filename": "dogpaw-0.18.0-windows-x64-setup.exe",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.18.0/dogpaw-0.18.0-windows-x64-setup.exe",
-      "sha256": "0bdebb2aec46082465114b191ebc7c978289e2d8f8bd56ef117a803c04e4fd35",
-      "size": 38520832
+      "filename": "dogpaw-0.18.1-windows-x64-setup.exe",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.18.1/dogpaw-0.18.1-windows-x64-setup.exe",
+      "sha256": "68cbc8a5947b6c838228eafc5e34f49cde7542f82d9a8b7e3b770cc0be479032",
+      "size": 38532608
     }
   ]
 }

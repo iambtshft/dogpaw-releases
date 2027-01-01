@@ -2,13 +2,13 @@
   "schemaVersion": 1,
   "channel": "stable",
   "keyId": "android-2026-a",
-  "feedRevision": 17,
+  "feedRevision": 18,
   "applicationId": "dev.btshft.dogpaw.android",
-  "version": "0.18.0",
-  "versionCode": 17,
-  "publishedAt": "2026-12-30T00:13:27Z",
-  "expiresAt": "2027-01-29T00:13:27Z",
-  "notes": "dogpaw 0.18.0 for Android and Android TV.",
+  "version": "0.18.1",
+  "versionCode": 18,
+  "publishedAt": "2027-01-01T19:36:00Z",
+  "expiresAt": "2027-01-31T19:36:00Z",
+  "notes": "Desktop/TV keepalives, AmneziaWG 3.1 rekey/lifecycle stability, TCP-53 probes on external stream proxies, wake DNS/XUDP flush, and IPv6 fail-fast.",
   "artifacts": [
     {
       "target": "android",
@@ -19,10 +19,10 @@
         "arm64-v8a",
         "armeabi-v7a"
       ],
-      "filename": "dogpaw-0.18.0-universal.apk",
-      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.18.0/dogpaw-0.18.0-universal.apk",
-      "size": 143976806,
-      "sha256": "168f5c5abf0969b3284c779d2be80b430d951464c4dea457dd17f375521ce1f8",
+      "filename": "dogpaw-0.18.1-universal.apk",
+      "url": "https://github.com/iambtshft/dogpaw-releases/releases/download/v0.18.1/dogpaw-0.18.1-universal.apk",
+      "size": 144091494,
+      "sha256": "e896463b8bb14d8e1e5f695423b90602cfcff9f85d92e3d2c4233648ab05163b",
       "signingCertSha256": "9b2cb2d79cea9e6f375624329d08ddbdddadcf326e8b8a2494b89f5c07dab691"
     }
   ]
